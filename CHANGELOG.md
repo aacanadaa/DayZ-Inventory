@@ -1,3 +1,14 @@
+# DayZ Inventory 2.1.0 — Item sizes (opt-in)
+
+DayZ-style multi-cell item sizes in the main inventory (opt-in via `config/dayz_inventory.properties`), plus CI publishing improvements.
+
+## New
+
+- **Multi-cell item sizes (opt-in):** Items can occupy multiple grid cells in the main inventory (`GridLayout`, `ItemSizeRules`, `ItemSizes`), configured through `config/dayz_inventory.properties`.
+- **CI & publishing:** Per-version publishing support, Gradle plugin caching across matrix jobs, and automatic release jar attachments.
+
+---
+
 # DayZ Inventory 2.0.0 — Forge 1.20.1 is back, the Curios and JEI buttons work, and a config file
 
 **If you play Forge 1.20.1, this is the first new file for you since 1.4.3.** 1.20.1 Forge returns to
